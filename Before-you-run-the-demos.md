@@ -9,7 +9,7 @@ Those libraries are available in the [Releases](https://github.com/webui-dev/web
 
 The bin64 directory also includes the debug libraries in case you need to get more debug information in the console.
 
-In the case of Windows or Linux applications you can place the WebUI library in any directory as long as you set the WebUI.LoaderDLLPath property accordingly.
+In the case of Windows or Linux applications you can place the WebUI library in any directory as long as you set the WebUI.LibraryPath property accordingly.
 
 In the case of MacOS applications the webui-2.dylib [dynamic library](https://developer.apple.com/documentation/xcode/embedding-nonstandard-code-structures-in-a-bundle) must be in the _MyApplication.app/Contents/Frameworks_ directory. 
 
