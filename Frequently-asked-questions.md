@@ -1,0 +1,2 @@
+* Does WebUI support Android and iOS?
+    * No. The browsers on the mobile OS work/run entirely differently. Your best option is to use the native OS [Android-WebView](https://developer.android.com/reference/android/webkit/WebView). See [this discussion](https://github.com/webui-dev/webui/discussions/154) at the WebUI project.
